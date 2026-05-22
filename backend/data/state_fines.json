@@ -1,0 +1,170 @@
+{
+  "note": "Many states have amended fines to be higher than the national baseline (MV Act 2019). Amounts shown are in INR.",
+  "states": {
+    "delhi": {
+      "name": "Delhi",
+      "authority": "Traffic Police Delhi / GNCT",
+      "overrides": {
+        "mv_183_lmv": { "first_offense": 2000, "repeat_offense": 4000, "note": "Higher fine in Delhi" },
+        "mv_194c": { "first_offense": 1000, "note": "Same as national" },
+        "mv_194f": { "first_offense": 5000, "note": "Strictly enforced" },
+        "no_puc": { "first_offense": 10000, "note": "Strictly enforced due to pollution" },
+        "signal_jump": { "first_offense": 1000 },
+        "no_parking": { "first_offense": 2000, "note": "Higher in Delhi" }
+      },
+      "special_rules": [
+        "Odd-Even scheme applicable during pollution emergencies",
+        "Diesel vehicles older than 10 years banned in Delhi",
+        "Petrol vehicles older than 15 years banned in Delhi",
+        "E-challans issued via automated camera system"
+      ],
+      "helpline": "011-25844444",
+      "echallan_portal": "https://echallan.parivahan.gov.in"
+    },
+    "maharashtra": {
+      "name": "Maharashtra",
+      "authority": "Maharashtra Traffic Police",
+      "overrides": {
+        "mv_181": { "first_offense": 5000 },
+        "mv_185": { "first_offense": 10000, "repeat_offense": 15000 },
+        "mv_194c": { "first_offense": 1500, "note": "Higher in Maharashtra" },
+        "mv_194b": { "first_offense": 1500 }
+      },
+      "special_rules": [
+        "Triple riding on two-wheelers strictly penalized",
+        "Mumbai has specific No-Honking zones near hospitals and courts",
+        "Auto-rickshaws must use meters – overcharging is penalized"
+      ],
+      "helpline": "022-22621855",
+      "echallan_portal": "https://echallan.parivahan.gov.in"
+    },
+    "karnataka": {
+      "name": "Karnataka",
+      "authority": "Karnataka State Police – Traffic Division",
+      "overrides": {
+        "mv_183_lmv": { "first_offense": 1000, "repeat_offense": 2000 },
+        "mv_194c": { "first_offense": 1000 },
+        "mv_194f": { "first_offense": 5000 }
+      },
+      "special_rules": [
+        "Bangalore: strict lane discipline enforcement on ORR",
+        "No parking on footpaths – vehicle towed and ₹500-2000 fine",
+        "E-challan system active in Bengaluru city"
+      ],
+      "helpline": "080-22943200",
+      "echallan_portal": "https://echallan.parivahan.gov.in"
+    },
+    "tamil_nadu": {
+      "name": "Tamil Nadu",
+      "authority": "Tamil Nadu Police – Traffic Wing",
+      "overrides": {
+        "mv_194c": { "first_offense": 1000 },
+        "mv_194b": { "first_offense": 1000 },
+        "no_puc": { "first_offense": 10000 }
+      },
+      "special_rules": [
+        "Chennai: heavy fines for wrong-side driving near ECR",
+        "Four-lane roads – strictly no U-turns except at designated points",
+        "Special task force for drunk driving on weekends/holidays"
+      ],
+      "helpline": "044-28447777",
+      "echallan_portal": "https://echallan.parivahan.gov.in"
+    },
+    "telangana": {
+      "name": "Telangana",
+      "authority": "Telangana State Traffic Police",
+      "overrides": {
+        "mv_183_lmv": { "first_offense": 2000 },
+        "mv_185": { "first_offense": 10000, "repeat_offense": 15000 }
+      },
+      "special_rules": [
+        "Hyderabad: automatic e-challans from CCTV cameras at major junctions",
+        "HMWS (Hi-sec city) has 24/7 surveillance-based enforcement",
+        "Strict action against autorickshaws violating fare meters"
+      ],
+      "helpline": "040-27852485",
+      "echallan_portal": "https://echallan.parivahan.gov.in"
+    },
+    "gujarat": {
+      "name": "Gujarat",
+      "authority": "Gujarat Police – Traffic Branch",
+      "overrides": {
+        "mv_185": { "first_offense": 10000 }
+      },
+      "special_rules": [
+        "Gujarat is a dry state – alcohol prohibited; DUI penalties enforced strictly",
+        "Ahmedabad BRT corridor: no private vehicles allowed",
+        "School zone enforcement very strict (30 km/h limit)"
+      ],
+      "helpline": "079-25506000",
+      "echallan_portal": "https://echallan.parivahan.gov.in"
+    },
+    "rajasthan": {
+      "name": "Rajasthan",
+      "authority": "Rajasthan Police Traffic Department",
+      "overrides": {},
+      "special_rules": [
+        "Desert highways: night-time driving restrictions for heavy vehicles",
+        "Tourist vehicle special permits required",
+        "Jaipur city: CCTV-based e-challan system active"
+      ],
+      "helpline": "0141-2744000",
+      "echallan_portal": "https://echallan.parivahan.gov.in"
+    },
+    "west_bengal": {
+      "name": "West Bengal",
+      "authority": "West Bengal Traffic Police",
+      "overrides": {
+        "mv_194c": { "first_offense": 1000 }
+      },
+      "special_rules": [
+        "Kolkata: heritage tram routes – vehicles must stop for trams",
+        "High fatality zones on NH-12 and NH-16 – enhanced patrolling",
+        "Ferry ghats: strict crowd and vehicle management"
+      ],
+      "helpline": "033-22143030",
+      "echallan_portal": "https://echallan.parivahan.gov.in"
+    },
+    "punjab": {
+      "name": "Punjab",
+      "authority": "Punjab Police – Traffic Department",
+      "overrides": {
+        "mv_185": { "first_offense": 10000, "repeat_offense": 15000, "note": "Strictly enforced" }
+      },
+      "special_rules": [
+        "Tractor-trolley operations restricted on NH at night",
+        "Ludhiana and Amritsar: e-challan systems operational",
+        "Strict action against modified silencers and DJ vehicles"
+      ],
+      "helpline": "0172-2748400",
+      "echallan_portal": "https://echallan.parivahan.gov.in"
+    },
+    "kerala": {
+      "name": "Kerala",
+      "authority": "Kerala Motor Vehicle Department & Police",
+      "overrides": {
+        "mv_183_lmv": { "first_offense": 2000, "repeat_offense": 4000, "note": "Stricter enforcement" },
+        "mv_185": { "first_offense": 10000, "repeat_offense": 15000 }
+      },
+      "special_rules": [
+        "Mountain roads (Munnar, Vagamon): speed governors mandatory for tourist buses",
+        "Thrissur Pooram: special traffic diversions annually",
+        "Kerala: first Indian state to introduce significant penalties under amended MV Act 2019"
+      ],
+      "helpline": "0471-2300100",
+      "echallan_portal": "https://echallan.parivahan.gov.in"
+    }
+  },
+  "echallan_payment": {
+    "national_portal": "https://echallan.parivahan.gov.in",
+    "steps": [
+      "Go to echallan.parivahan.gov.in",
+      "Click 'Check Challan Status'",
+      "Enter Vehicle Number or Challan Number",
+      "View details and click 'Pay Now'",
+      "Pay via Net Banking, UPI, Debit/Credit Card",
+      "Download payment receipt"
+    ],
+    "helpline": "1800-120-1400"
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "metadata": {
+    "country": "India",
+    "act": "Motor Vehicles (Amendment) Act, 2019",
+    "effective_date": "2019-09-01",
+    "currency": "INR",
+    "note": "Fines in Indian Rupees. States may impose higher fines under their own regulations."
+  },
+  "categories": [
+    { "id": "license", "name": "License & Registration", "icon": "🪪" },
+    { "id": "safety", "name": "Safety Equipment", "icon": "⛑️" },
+    { "id": "speed", "name": "Speed Violations", "icon": "🏎️" },
+    { "id": "dui", "name": "Drunk / Impaired Driving", "icon": "🍺" },
+    { "id": "insurance", "name": "Insurance & Documents", "icon": "📄" },
+    { "id": "mobile", "name": "Mobile Phone Use", "icon": "📱" },
+    { "id": "overload", "name": "Overloading", "icon": "⚖️" },
+    { "id": "general", "name": "General Violations", "icon": "⚠️" },
+    { "id": "serious", "name": "Serious Offenses", "icon": "🚨" }
+  ],
+  "violations": [
+    {
+      "id": "mv_177",
+      "section": "Section 177",
+      "name": "General traffic rule violation",
+      "description": "Any traffic rule violation not covered by other specific sections",
+      "category": "general",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 500, "imprisonment": null },
+        "repeat_offense": { "fine": 1500, "imprisonment": null }
+      },
+      "keywords": ["general", "traffic rule", "minor violation"]
+    },
+    {
+      "id": "mv_179",
+      "section": "Section 179",
+      "name": "Disobeying orders of authorities",
+      "description": "Disobeying directions given by a police officer or traffic authority",
+      "category": "general",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 2000, "imprisonment": null },
+        "repeat_offense": { "fine": 2000, "imprisonment": null }
+      },
+      "keywords": ["disobey", "police", "authority", "order", "ignore officer"]
+    },
+    {
+      "id": "mv_180",
+      "section": "Section 180",
+      "name": "Allowing unauthorized person to drive",
+      "description": "Permitting a person without a valid license to drive your vehicle",
+      "category": "license",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 5000, "imprisonment": "3 months" },
+        "repeat_offense": { "fine": 5000, "imprisonment": "3 months" }
+      },
+      "keywords": ["unauthorized", "unlicensed", "allow to drive", "permit driving"]
+    },
+    {
+      "id": "mv_181",
+      "section": "Section 181",
+      "name": "Driving without a license",
+      "description": "Operating a motor vehicle without a valid driving license",
+      "category": "license",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 5000, "imprisonment": null },
+        "repeat_offense": { "fine": 10000, "imprisonment": null }
+      },
+      "keywords": ["no license", "without license", "no dl", "unlicensed driver", "driving license", "licence"]
+    },
+    {
+      "id": "mv_182",
+      "section": "Section 182",
+      "name": "Driving despite disqualification",
+      "description": "Driving a vehicle after license has been suspended or revoked",
+      "category": "license",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 10000, "imprisonment": "3 months" },
+        "repeat_offense": { "fine": 10000, "imprisonment": "3 months" }
+      },
+      "keywords": ["disqualified", "suspended license", "revoked license", "banned driving"]
+    },
+    {
+      "id": "mv_183_lmv",
+      "section": "Section 183(1)",
+      "name": "Over-speeding (Light Motor Vehicle)",
+      "description": "Exceeding prescribed speed limit in a light motor vehicle (car, jeep, etc.)",
+      "category": "speed",
+      "vehicle_types": ["four_wheeler", "two_wheeler"],
+      "penalties": {
+        "first_offense": { "fine": 1000, "imprisonment": null },
+        "repeat_offense": { "fine": 2000, "imprisonment": null }
+      },
+      "keywords": ["speeding", "over speed", "overspeed", "fast driving", "speed limit", "speed violation", "over-speeding"]
+    },
+    {
+      "id": "mv_183_hmv",
+      "section": "Section 183(2)",
+      "name": "Over-speeding (Medium/Heavy Motor Vehicle)",
+      "description": "Exceeding prescribed speed limit in a medium or heavy commercial vehicle",
+      "category": "speed",
+      "vehicle_types": ["heavy_vehicle", "commercial"],
+      "penalties": {
+        "first_offense": { "fine": 2000, "imprisonment": null },
+        "repeat_offense": { "fine": 4000, "imprisonment": null }
+      },
+      "keywords": ["speeding truck", "bus speeding", "heavy vehicle speed", "commercial speed"]
+    },
+    {
+      "id": "mv_184",
+      "section": "Section 184",
+      "name": "Dangerous / reckless driving",
+      "description": "Driving in a manner dangerous to the public, including rash driving",
+      "category": "serious",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 5000, "imprisonment": "6 months" },
+        "repeat_offense": { "fine": 10000, "imprisonment": "2 years" }
+      },
+      "keywords": ["rash", "reckless", "dangerous driving", "road rage", "aggressive driving", "zigzag"]
+    },
+    {
+      "id": "mv_185",
+      "section": "Section 185",
+      "name": "Drunken driving / driving under influence",
+      "description": "Driving under the influence of alcohol or drugs (BAC > 30mg per 100ml blood)",
+      "category": "dui",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 10000, "imprisonment": "6 months" },
+        "repeat_offense": { "fine": 15000, "imprisonment": "2 years" }
+      },
+      "keywords": ["drunk", "alcohol", "drunken", "DUI", "drink and drive", "under influence", "impaired", "intoxicated", "breathalyzer"]
+    },
+    {
+      "id": "mv_186",
+      "section": "Section 186",
+      "name": "Driving when physically / mentally unfit",
+      "description": "Operating a vehicle while physically or mentally unfit to drive safely",
+      "category": "serious",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 1000, "imprisonment": null },
+        "repeat_offense": { "fine": 2000, "imprisonment": null }
+      },
+      "keywords": ["unfit", "ill", "sick driving", "mentally unfit", "physically unfit"]
+    },
+    {
+      "id": "mv_188",
+      "section": "Section 188",
+      "name": "Racing on public roads",
+      "description": "Participating in or organizing races or speed trials on public roads",
+      "category": "serious",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 5000, "imprisonment": "1 month" },
+        "repeat_offense": { "fine": 10000, "imprisonment": "1 month" }
+      },
+      "keywords": ["racing", "race", "speed trial", "drag race", "street racing"]
+    },
+    {
+      "id": "mv_190",
+      "section": "Section 190",
+      "name": "Vehicle in unsafe / defective condition",
+      "description": "Using a vehicle with defective parts including brakes, lights, steering, or tyres",
+      "category": "general",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 5000, "imprisonment": null },
+        "repeat_offense": { "fine": 10000, "imprisonment": null }
+      },
+      "keywords": ["defective vehicle", "unsafe vehicle", "faulty brakes", "broken lights", "bald tyre", "no lights"]
+    },
+    {
+      "id": "mv_192",
+      "section": "Section 192",
+      "name": "Using vehicle without registration",
+      "description": "Operating a motor vehicle that is not registered with the RTO",
+      "category": "license",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 5000, "imprisonment": null },
+        "repeat_offense": { "fine": 10000, "imprisonment": null }
+      },
+      "keywords": ["no registration", "unregistered vehicle", "no RC", "registration certificate", "without RC"]
+    },
+    {
+      "id": "mv_194b",
+      "section": "Section 194B",
+      "name": "Not wearing seat belt",
+      "description": "Driver or front-seat passenger not wearing a seat belt while vehicle is in motion",
+      "category": "safety",
+      "vehicle_types": ["four_wheeler", "three_wheeler"],
+      "penalties": {
+        "first_offense": { "fine": 1000, "imprisonment": null },
+        "repeat_offense": { "fine": 1000, "imprisonment": null }
+      },
+      "keywords": ["seat belt", "seatbelt", "no belt", "without belt", "safety belt"]
+    },
+    {
+      "id": "mv_194c",
+      "section": "Section 194C",
+      "name": "Not wearing helmet",
+      "description": "Riding a two-wheeler without an ISI-certified protective helmet",
+      "category": "safety",
+      "vehicle_types": ["two_wheeler"],
+      "penalties": {
+        "first_offense": { "fine": 1000, "imprisonment": null, "other": "License suspended for 3 months" },
+        "repeat_offense": { "fine": 1000, "imprisonment": null, "other": "License suspended for 3 months" }
+      },
+      "keywords": ["helmet", "no helmet", "without helmet", "headgear", "protective gear", "bike helmet"]
+    },
+    {
+      "id": "mv_194e",
+      "section": "Section 194E",
+      "name": "Obstructing emergency vehicles",
+      "description": "Failing to give way to ambulance, fire brigade, or other emergency vehicles",
+      "category": "serious",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 10000, "imprisonment": null },
+        "repeat_offense": { "fine": 10000, "imprisonment": null }
+      },
+      "keywords": ["ambulance", "emergency vehicle", "blocking", "obstruct", "fire engine", "police van"]
+    },
+    {
+      "id": "mv_194f",
+      "section": "Section 194F",
+      "name": "Using mobile phone while driving",
+      "description": "Holding and using a mobile phone or handheld device while driving",
+      "category": "mobile",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 5000, "imprisonment": null },
+        "repeat_offense": { "fine": 10000, "imprisonment": null }
+      },
+      "keywords": ["mobile", "phone", "cell phone", "texting", "calling while driving", "handheld", "smartphone"]
+    },
+    {
+      "id": "mv_196",
+      "section": "Section 196",
+      "name": "Driving without insurance",
+      "description": "Operating a vehicle without a valid third-party insurance policy",
+      "category": "insurance",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 2000, "imprisonment": "3 months" },
+        "repeat_offense": { "fine": 4000, "imprisonment": "3 months" }
+      },
+      "keywords": ["no insurance", "without insurance", "uninsured", "insurance expired", "no policy"]
+    },
+    {
+      "id": "mv_199",
+      "section": "Section 199A",
+      "name": "Juvenile / minor driving",
+      "description": "A person below 18 years of age driving a motor vehicle; guardian or owner held liable",
+      "category": "serious",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 25000, "imprisonment": "3 years", "other": "Guardian/owner prosecuted; vehicle registration cancelled" },
+        "repeat_offense": { "fine": 25000, "imprisonment": "3 years" }
+      },
+      "keywords": ["juvenile", "minor driving", "underage", "below 18", "teenager driving", "child driving"]
+    },
+    {
+      "id": "mv_194_overload",
+      "section": "Section 194",
+      "name": "Overloading (goods vehicle)",
+      "description": "Loading a goods vehicle beyond its registered carrying capacity",
+      "category": "overload",
+      "vehicle_types": ["heavy_vehicle", "commercial"],
+      "penalties": {
+        "first_offense": { "fine": 20000, "imprisonment": null, "other": "₹2,000 per extra tonne of excess load" },
+        "repeat_offense": { "fine": 20000, "imprisonment": null, "other": "₹2,000 per extra tonne" }
+      },
+      "keywords": ["overloading", "overload", "excess weight", "goods vehicle", "truck overload"]
+    },
+    {
+      "id": "mv_194a_overload",
+      "section": "Section 194A",
+      "name": "Overloading passengers",
+      "description": "Carrying more passengers than the vehicle's registered seating capacity",
+      "category": "overload",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 1000, "imprisonment": null, "other": "₹1,000 per extra passenger" },
+        "repeat_offense": { "fine": 1000, "imprisonment": null, "other": "₹1,000 per extra passenger" }
+      },
+      "keywords": ["passenger overload", "too many passengers", "overcrowded", "excess passengers"]
+    },
+    {
+      "id": "signal_jump",
+      "section": "Section 177 / 119",
+      "name": "Jumping red signal / traffic light",
+      "description": "Passing through a red traffic light or stop line without stopping",
+      "category": "general",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 1000, "imprisonment": null },
+        "repeat_offense": { "fine": 1000, "imprisonment": null }
+      },
+      "keywords": ["red light", "signal jump", "traffic light", "jump signal", "run red light", "stop line"]
+    },
+    {
+      "id": "wrong_side",
+      "section": "Section 184",
+      "name": "Wrong-side driving",
+      "description": "Driving on the wrong side of the road (against traffic flow)",
+      "category": "serious",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 5000, "imprisonment": "6 months" },
+        "repeat_offense": { "fine": 10000, "imprisonment": "2 years" }
+      },
+      "keywords": ["wrong side", "wrong lane", "one way", "against traffic", "counter flow"]
+    },
+    {
+      "id": "no_parking",
+      "section": "Section 177",
+      "name": "Illegal parking / no-parking zone",
+      "description": "Parking in a no-parking zone, blocking traffic, or on footpaths",
+      "category": "general",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 500, "imprisonment": null },
+        "repeat_offense": { "fine": 1500, "imprisonment": null }
+      },
+      "keywords": ["parking", "no parking", "illegal parking", "towing", "wrong parking"]
+    },
+    {
+      "id": "no_puc",
+      "section": "Section 190(2)",
+      "name": "Without PUC certificate",
+      "description": "Operating a vehicle without a valid Pollution Under Control (PUC) certificate",
+      "category": "insurance",
+      "vehicle_types": ["all"],
+      "penalties": {
+        "first_offense": { "fine": 10000, "imprisonment": "6 months" },
+        "repeat_offense": { "fine": 10000, "imprisonment": "6 months" }
+      },
+      "keywords": ["PUC", "pollution", "emission", "polluting vehicle", "no PUC", "smoke", "exhaust"]
+    }
+  ],
+  "speed_limits": {
+    "expressway": { "car_jeep_van": 120, "motorcycle": 80, "light_commercial": 100, "bus_truck": 100 },
+    "national_highway": { "car_jeep_van": 100, "motorcycle": 80, "light_commercial": 80, "bus_truck": 80 },
+    "state_highway": { "car_jeep_van": 80, "motorcycle": 60, "light_commercial": 60, "bus_truck": 60 },
+    "urban_area": { "car_jeep_van": 50, "motorcycle": 50, "light_commercial": 40, "bus_truck": 40 },
+    "school_hospital_zone": { "all": 30 },
+    "near_school_timing": { "all": 25 }
+  },
+  "documents_required": [
+    { "doc": "Driving License (DL)", "authority": "RTO", "validity": "As per license class" },
+    { "doc": "Registration Certificate (RC)", "authority": "RTO", "validity": "15 years (renewable)" },
+    { "doc": "Insurance Certificate", "authority": "Insurance Company", "validity": "1 year (renewable)" },
+    { "doc": "PUC Certificate", "authority": "Authorized Test Center", "validity": "6-12 months" },
+    { "doc": "Fitness Certificate (Commercial only)", "authority": "RTO", "validity": "1-2 years" },
+    { "doc": "Permit (Commercial only)", "authority": "RTO/State Govt", "validity": "Varies" }
+  ],
+  "bac_limits": {
+    "general": "30mg of alcohol per 100ml of blood",
+    "commercial_drivers": "0mg (zero tolerance)",
+    "law": "Motor Vehicles Act, Section 185"
+  }
+}

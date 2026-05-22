@@ -1,0 +1,167 @@
+{
+  "countries": [
+    {
+      "code": "IN",
+      "name": "India",
+      "flag": "🇮🇳",
+      "drive_side": "left",
+      "speed_units": "km/h",
+      "bac_limit": 0.03,
+      "key_rules": [
+        "Helmet mandatory for two-wheeler riders and pillion",
+        "Seat belt mandatory for front seats; rear seats in many states",
+        "Mobile phone use while driving prohibited",
+        "Third-party insurance mandatory under Motor Vehicles Act",
+        "PUC certificate required every 6 months",
+        "Speed limit: 50 km/h urban, 100 km/h national highway, 120 km/h expressway"
+      ],
+      "emergency_numbers": { "police": "100", "ambulance": "108", "fire": "101", "highway_patrol": "1033" },
+      "notable": "MV Amendment Act 2019 significantly increased penalties to deter violations."
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "drive_side": "right",
+      "speed_units": "mph",
+      "bac_limit": 0.08,
+      "key_rules": [
+        "Laws vary by state; federal baseline applies on interstate highways",
+        "Speed limit: 25 mph school zone, 55-70 mph highway (varies by state)",
+        "Seat belt mandatory in all states (varies for rear passengers)",
+        "Mobile phone: hands-free required in most states; texting banned nationwide",
+        "Running red lights and stop signs strictly enforced",
+        "DUI (Driving Under Influence): BAC ≥ 0.08% for adults; 0.00% for under-21",
+        "Turn signals mandatory when changing lanes",
+        "School buses: must stop when bus is loading/unloading with flashing lights"
+      ],
+      "emergency_numbers": { "all": "911" },
+      "notable": "Traffic laws are primarily state-level; penalties differ significantly across states (e.g., CA, NY, TX)."
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "drive_side": "left",
+      "speed_units": "mph",
+      "bac_limit": 0.08,
+      "key_rules": [
+        "Speed limits: 30 mph built-up areas, 60 mph single carriageway, 70 mph motorway",
+        "Seat belts mandatory for all occupants",
+        "Mobile phone: hands-free only; handheld use = £200 fine + 6 penalty points",
+        "Driving without insurance: up to £5,000 fine + 6-8 penalty points",
+        "Speeding fine: from £100 to 150% of weekly income for serious cases",
+        "MOT test required annually for vehicles over 3 years",
+        "Driving without tax (VED): up to £1,000 fine",
+        "Learner drivers must display 'L' plates"
+      ],
+      "emergency_numbers": { "all": "999", "non_emergency": "101" },
+      "notable": "UK uses a penalty points system; 12 points = automatic driving ban (totting up)."
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates (UAE)",
+      "flag": "🇦🇪",
+      "drive_side": "right",
+      "speed_units": "km/h",
+      "bac_limit": 0.0,
+      "key_rules": [
+        "Zero tolerance for alcohol while driving (UAE law prohibits alcohol for non-residents at 0.0 BAC)",
+        "Speed cameras ubiquitous – 20 km/h grace buffer on many roads",
+        "Speed limits: 60 km/h city, 100 km/h highways, 120-140 km/h on some expressways",
+        "Seat belt mandatory for all occupants",
+        "Mobile phone: AED 800 fine for handheld use",
+        "Tailgating: AED 400 fine + 4 black points",
+        "Jumping red light: AED 1,000 + 12 black points + 30-day vehicle impound",
+        "Black points system: 24 points = license suspended for 3 months"
+      ],
+      "fines_currency": "AED",
+      "emergency_numbers": { "police": "999", "ambulance": "998", "all": "999" },
+      "notable": "UAE uses a black-points demerit system. Accumulated 24 points leads to license suspension."
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "flag": "🇸🇬",
+      "drive_side": "left",
+      "speed_units": "km/h",
+      "bac_limit": 0.08,
+      "key_rules": [
+        "Speed limits: 50 km/h city, 90 km/h expressways",
+        "Seat belt mandatory for all occupants including rear seats",
+        "Mobile phone use while driving: S$1,000 fine or 6 months jail (first offence)",
+        "Drunk driving: BAC > 35 micrograms per 100ml breath; S$1,000-10,000 fine + jail",
+        "Red light camera (RLC) system: automatic challan",
+        "Demerit points system: 24 points = 12 weeks suspension",
+        "Expressway speed cameras and average speed cameras are common",
+        "Parking: ERP (Electronic Road Pricing) zones strictly enforced"
+      ],
+      "fines_currency": "SGD",
+      "emergency_numbers": { "police": "999", "ambulance": "995", "fire": "995" },
+      "notable": "Singapore has one of the world's safest road systems due to strict enforcement and ERP pricing."
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "drive_side": "left",
+      "speed_units": "km/h",
+      "bac_limit": 0.05,
+      "key_rules": [
+        "Speed limits: 50 km/h urban (default), 40 km/h school zones, 110 km/h rural highways",
+        "BAC limit: 0.05% for general drivers; 0.00% for learners and probationary drivers",
+        "Seat belt mandatory for all occupants",
+        "Mobile phone: illegal to hold while driving; hands-free required; fine ~AUD 500+",
+        "Random breath testing (RBT) conducted frequently",
+        "Double demerit points apply on public holidays",
+        "Fatigue laws: mandatory rest stops for long-distance drivers",
+        "School zones strictly enforced 7-9am and 2:30-4pm on school days"
+      ],
+      "fines_currency": "AUD",
+      "emergency_numbers": { "all": "000" },
+      "notable": "Traffic laws differ by state/territory in Australia. Double demerit points over holiday periods are a unique feature."
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "drive_side": "right",
+      "speed_units": "km/h",
+      "bac_limit": 0.05,
+      "key_rules": [
+        "Autobahn: recommended speed 130 km/h; some sections have no limit",
+        "Urban limit: 50 km/h (30 km/h in residential/school zones)",
+        "Seat belt mandatory for all occupants",
+        "Winter tyres mandatory from October to April",
+        "Overtaking on the right (undertaking) prohibited",
+        "Mobile phone handheld use: €100 fine + 1 point in Flensburg",
+        "Driving under influence (BAC ≥ 0.05%): heavy fines and points",
+        "Passing a school bus while loading: strictly prohibited"
+      ],
+      "fines_currency": "EUR",
+      "emergency_numbers": { "police": "110", "ambulance_fire": "112" },
+      "notable": "Germany uses the Flensburg points system for traffic offenses. 8 points = license suspended."
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "drive_side": "right",
+      "speed_units": "km/h",
+      "bac_limit": 0.08,
+      "key_rules": [
+        "Speed limits: 50 km/h city, 80-100 km/h highways, 110 km/h some provinces",
+        "Seat belt mandatory for all occupants",
+        "Mobile phone: prohibited in all provinces; hands-free required",
+        "School buses: must stop when lights are flashing in most provinces",
+        "Winter tyres required October-April in Quebec and BC mountain areas",
+        "Impaired driving (BAC ≥ 0.08%): criminal offense; license suspension, heavy fines",
+        "Photo radar used for speed enforcement in school/construction zones",
+        "Cyclists have equal road rights"
+      ],
+      "fines_currency": "CAD",
+      "emergency_numbers": { "all": "911" },
+      "notable": "Canada follows provincial laws; penalties differ significantly between Ontario, BC, Quebec, etc."
+    }
+  ]
+}
